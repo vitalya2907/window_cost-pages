@@ -1,0 +1,1 @@
+import{createQuotePdf as e}from"./quote-pdf-CRJCnpO3.js";function t(t,n){let r=t.items.map(e=>({...e,catalogVersion:`installation`,unitKopecks:null,pending:[],details:e.details??[]}));return e(r,n,new Date,void 0,void 0,`Чертежи · заказ № ${t.number}`,``,`drawings`)}export{t as createInstallationDrawings};
