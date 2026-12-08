@@ -1,0 +1,1 @@
+import{t as e}from"./quote-pdf-CY28ypPH.js";function t(t,n){let r=t.items.map(e=>({...e,catalogVersion:`production`,unitKopecks:null,pending:[],details:e.details??[]}));return e(r,n,new Date,void 0,void 0,`Заказ № ${t.number}`,``,`drawings`,{customerName:t.customerName,phone:t.phone,deliveryAddress:t.address})}export{t as createProductionDrawings};
