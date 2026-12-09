@@ -1,0 +1,2 @@
+import{r as e}from"./index-BJhWJLCw.js";import{t}from"./quote-pdf-CsW7W1rZ.js";function n(n,r,i=!1){let a=n.items.map(e=>({...e,catalogVersion:`installation`,unitKopecks:null,pending:[],details:e.details??[]}));return t(a,r,new Date,void 0,void 0,`Чертежи · заказ № ${n.number}`,``,`drawings`,i?{drawingTask:{title:`Задание на монтаж`,lines:[...n.installer?[`Монтажник: ${n.installer.name} · ${n.installer.phone}`]:[],...e(n).split(`
+`).slice(1,-1).filter(Boolean)]}}:{})}export{n as createInstallationDrawings};
