@@ -1,0 +1,1 @@
+var e={quote_pdf:`Коммерческое предложение в PDF`,preliminary:`Предварительный расчёт`,viber_send:`Отправка документов в Viber`,quote_archive:`Заявки`,crm:`CRM`,production:`Производство`,custom_branding:`Персональное оформление`,png_export:`Экспорт PNG`,contract:`Договоры`,drawings:`Чертежи`,quote_reuse:`Создание на основе сохранённого`};export{e as t};
